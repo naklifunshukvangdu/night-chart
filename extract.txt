@@ -1,0 +1,1 @@
+OCR of chart digit sprites from questionData API.
